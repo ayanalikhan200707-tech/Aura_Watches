@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Watches - Luxury Timepieces</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .logo a::before {
+            content: url('https://via.placeholder.com/200x50/1a1a1a/D4AF37?text=AURA+WATCHES');
+            display: block;
+            height: 50px;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* FIX: "View Collection" links styling */
+        .collection-info a {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #D4AF37;
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 15px;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .collection-info a:hover {
+            background-color: transparent;
+            color: #D4AF37;
+            border-color: #D4AF37;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        /* Ensure collection cards have proper styling */
+        .collections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .collection-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .collection-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .collection-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .collection-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .collection-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            color: white;
+            padding: 30px 20px 20px;
+            text-align: center;
+        }
+        
+        .collection-info h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #D4AF37;
+        }
+        
+        .collection-info p {
+            font-size: 18px;
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"></a>
+                </div>
+                
+                <nav class="desktop-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="store-locator.html">Store Locator</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="mobile-nav" id="mobileNav">
+                <ul class="mobile-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="store-locator.html">Store Locator</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>TIMELESS ELEGANCE</h1>
+                <p>Swiss precision meets contemporary design</p>
+                <a href="products.html" class="btn">Explore Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="collections">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            
+            <div class="collections-grid">
+                <div class="collection-card">
+                 <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=600&fit=crop&auto=format" alt="SPORTZ Collection">
+                    <div class="collection-info">
+                        <h3>SPORTZ</h3>
+                        <p>For the active lifestyle</p>
+                        <a href="products.html?category=sportz">View Collection</a>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=800&auto=format&fit=crop" alt="PREMIER Collection">
+                    <div class="collection-info">
+                        <h3>PREMIER</h3>
+                        <p>Luxury and elegance</p>
+                        <a href="products.html?category=premier">View Collection</a>
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?w=800&auto=format&fit=crop" alt="CLASSIC Collection">
+                    <div class="collection-info">
+                        <h3>CLASSIC</h3>
+                        <p>Timeless designs</p>
+                        <a href="products.html?category=classic">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Aura</h2>
+            
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-gem"></i>
+                    <h3>Premium Materials</h3>
+                    <p>Using only the finest materials</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h3>Swiss Precision</h3>
+                    <p>Accuracy within ±2 seconds per day</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-water"></i>
+                    <h3>Water Resistant</h3>
+                    <p>Up to 100m water resistance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AURA WATCHES</h3>
+                    <p>Swiss luxury timepieces since 1985</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="store-locator.html">Store Locator</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="docs/price-list.docx" download>Price List</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aura Watches. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/mobile-menu.js"></script>
+</body>
+</html>

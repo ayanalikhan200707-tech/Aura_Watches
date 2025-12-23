@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Aura Watches</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .logo a::before {
+            content: url('https://via.placeholder.com/200x50/1a1a1a/D4AF37?text=AURA+WATCHES');
+            display: block;
+            height: 50px;
+        }
+
+        /* Temporary CSS if external CSS files are missing */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin: 10px 0 20px 0;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+
+        .btn.secondary {
+            background: transparent;
+            color: #007bff;
+            border: 2px solid #007bff;
+        }
+
+        .btn.secondary:hover {
+            background: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"></a>
+                </div>
+
+                <nav class="desktop-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html" class="active">Products</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="store-locator.html">Store Locator</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav class="mobile-nav" id="mobileNav">
+                <ul class="mobile-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="store-locator.html">Store Locator</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Explore our exquisite collection</p>
+        </div>
+    </section>
+
+    <section class="product-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sportz">SPORTZ</button>
+                <button class="filter-btn" data-filter="premier">PREMIER</button>
+                <button class="filter-btn" data-filter="classic">CLASSIC</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Card 1: SPORTZ Pro -->
+                <div class="product-card" data-category="sportz">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Aura Sportz Pro">
+                    <div class="product-info">
+                        <h3>Aura Sportz Pro</h3>
+                        <p class="price">RS: 299.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=1" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/sportz-pro.docx" class="btn secondary" download>
+                                <i class="fas fa-download"></i> Specs
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: PREMIER Elite (FIXED IMAGE) -->
+                <div class="product-card" data-category="premier">
+                    <img src="https://images.unsplash.com/photo-1551816230-ef5deaed4a26?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Aura Premier Elite">
+                    <div class="product-info">
+                        <h3>Aura Premier Elite</h3>
+                        <p class="price">RS: 599.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=2" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/premier-elite.docx" class="btn secondary" download>
+                                <i class="fas fa-download"></i> Specs
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: CLASSIC Heritage -->
+                <div class="product-card" data-category="classic">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Aura Classic Heritage">
+                    <div class="product-info">
+                        <h3>Aura Classic Heritage</h3>
+                        <p class="price">RS: 399.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=3" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/classic-heritage.docx" class="btn secondary" download>
+                                <i class="fas fa-download"></i> Specs
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: SPORTZ Lite -->
+                <div class="product-card" data-category="sportz">
+                    <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Aura Sportz Lite">
+                    <div class="product-info">
+                        <h3>Aura Sportz Lite</h3>
+                        <p class="price">RS: 199.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=4" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/sportz-lite.docx" class="btn secondary" download>
+                                <i class="fas fa-download"></i> Specs
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: PREMIER Royal -->
+                <div class="product-card" data-category="premier">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80&crop=left"
+                        alt="Aura Premier Royal">
+                    <div class="product-info">
+                        <h3>Aura Premier Royal</h3>
+                        <p class="price">RS: 799.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=5" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/premier-royal.docx" class="btn secondary" download>
+                                <i class="fas fa-download"></i> Specs
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: CLASSIC Vintage (FIXED IMAGE) -->
+                <div class="product-card" data-category="classic">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Aura Classic Vintage">
+                    <div class="product-info">
+                        <h3>Aura Classic Vintage</h3>
+                        <p class="price">RS: 349.99</p>
+                        <div class="product-actions">
+                            <a href="product-detail.html?id=6" class="btn">View Details</a>
+                            <!-- <a href="docs/product-specs/classic-vintage.docx" class="btn secondary" download -->
+                                <!-- <i class="fas fa-download"></i> Specs -->
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="download-section">
+        <div class="container">
+            <div class="download-card">
+                <i class="fas fa-file-alt"></i>
+                <h3>Download Price List</h3>
+                <p>Complete price list with all models</p>
+                <a href="docs/price-list.docx" class="btn" download>
+                    <i class="fas fa-download"></i> Download DOCX
+                </a>
+            </div>
+        </div> -->
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AURA WATCHES</h3>
+                    <p>Swiss luxury timepieces since 1985</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="store-locator.html">Store Locator</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="docs/price-list.docx" download>Price List</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aura Watches. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Temporary mobile menu functionality
+        document.getElementById('mobileToggle')?.addEventListener('click', function () {
+            const mobileNav = document.getElementById('mobileNav');
+            if (mobileNav.style.display === 'block') {
+                mobileNav.style.display = 'none';
+            } else {
+                mobileNav.style.display = 'block';
+            }
+        });
+
+        // Product filtering functionality
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function () {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                // Add active class to clicked button
+                this.classList.add('active');
+
+                const filter = this.getAttribute('data-filter');
+                const productCards = document.querySelectorAll('.product-card');
+
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
